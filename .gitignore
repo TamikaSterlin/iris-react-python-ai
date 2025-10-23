@@ -1,0 +1,10 @@
+# Node
+frontend/node_modules/
+frontend/.vite/
+
+# Python
+backend/__pycache__/
+backend/.venv/
+
+# MacOS
+.DS_Store
